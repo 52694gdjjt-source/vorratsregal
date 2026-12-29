@@ -1,1 +1,1 @@
-window.STAND={"v": "894ba9c793", "datum": "2026-12-28", "neu": ["Neuer Startbildschirm als Eingang zu allen Bereichen.", "Neu: Orte und Karten. Wichtige Orte speichern und direkt in Guru Maps öffnen."]};
+window.STAND={"v": "9ff00b541e", "datum": "2026-12-29", "neu": ["Neu: Dokumente. Pässe, Urkunden und Impfungen mit Passwort verschlüsselt auf dem iPhone ablegen.", "Neu: Abgleich. Den Stand per AirDrop oder iMessage teilen, die App führt beide Stände zusammen."]};
